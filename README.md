@@ -4,7 +4,7 @@
 
 ### One native PS5 title for your whole retro library
 
-**41 systems · USB or network share (SMB/NFS) · box covers & details · back to the same system after every game**
+**41 systems · USB or network share (SMB/NFS) · box covers & details*
 
 ![Firmware](https://img.shields.io/badge/Tested%20on-FW%2013.60-blue)
 ![Version](https://img.shields.io/badge/Version-0.1.0--beta.29-orange)
@@ -35,16 +35,6 @@ them yet — we need your help.
 2. Open EmuStation5, add your games, start one game, exit back to the list.
 3. Share your result in
    [Issues](https://github.com/dirazi83/EmuStation5-PS5/issues) — working or not.
-
-Please include in your report:
-
-- Your **firmware version** (for example 11.00, 12.02, 13.60)
-- Your jailbreak / kstuff version
-- What worked, what failed, and any error code (for example `CE-100096-6`)
-- Which system/game you tried, and USB or network share
-
-> ⚠️ **Do not update your console** just to try this. Stay on your
-> jailbreakable firmware. Test only if you are already jailbroken.
 
 Every report helps us build a real firmware compatibility list. Thank you! 🙏
 
