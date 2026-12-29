@@ -13,7 +13,7 @@
 
 ![EmuStation5 emulator backgrounds and controllers](screenshots/gallery.svg)
 
-*Emulator backgrounds and controllers included in the app.**
+*Emulator backgrounds and controllers included in the app.*
 
 [**⬇️ Download the .pkg from Releases**](https://github.com/dirazi83/EmuStation5-PS5/releases)
 
@@ -78,12 +78,11 @@ In game, the exit combo depends on the emulator (see the in-app guide);
 libretro-host cores use **hold Touchpad 1s**. In Porpoise,
 L1 + L2 + Touchpad is quick save and stays that way.
 
-## 📸 Screenshots
+## 📸 Emulator images
 
 ![Emulator gallery](screenshots/gallery.svg)
 
-More captures (game list, wizard, settings, dashboard) will be added here.
-Design mockups are never presented as screenshots.
+PlayStation, PlayStation 2, PSP, NES, SNES and Dreamcast backgrounds with their controllers. Every system in the app has its own set.
 
 ## 🙏 Credits
 
