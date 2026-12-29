@@ -1,11 +1,8 @@
 # Screenshots
 
-Fresh beta.29 screenshots are pending and none are published yet.
+Real captures of EmuStation5 running on a PS5 (FW 13.60).
+Design mockups are never presented as screenshots.
 
-The only verified real TV photo of the current UI shows the
-owner's personal console art, so it is withheld from this public
-repository pending explicit owner approval. Design mockups and
-old-UI renders exist, but they are not beta.29 screenshots and
-will not be presented as such.
+- `home.jpg` — home screen, PlayStation selected (real TV photo, EXIF stripped)
 
-Real captures from the clean public build will be added here.
+More captures (game list, setup wizard, settings, dashboard) will be added.
