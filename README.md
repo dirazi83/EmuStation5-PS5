@@ -11,9 +11,9 @@
 ![Title ID](https://img.shields.io/badge/Title-PPSA99983-green)
 ![Price](https://img.shields.io/badge/Free-never%20sold-brightgreen)
 
-![EmuStation5 home screen on a TV](screenshots/home.jpg)
+![EmuStation5 emulator backgrounds and controllers](screenshots/gallery.svg)
 
-*EmuStation5 running on a real PS5 (FW 13.60).*
+*Emulator backgrounds and controllers included in the app.**
 
 [**⬇️ Download the .pkg from Releases**](https://github.com/dirazi83/EmuStation5-PS5/releases)
 
@@ -80,7 +80,7 @@ L1 + L2 + Touchpad is quick save and stays that way.
 
 ## 📸 Screenshots
 
-![Home — PlayStation selected](screenshots/home.jpg)
+![Emulator gallery](screenshots/gallery.svg)
 
 More captures (game list, wizard, settings, dashboard) will be added here.
 Design mockups are never presented as screenshots.
